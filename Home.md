@@ -25,3 +25,8 @@ Installingar:
 
 ![image](https://github.com/barionleg/runasdate/assets/102619282/6e7be5b6-b8bb-4af2-be63-87eb2880d184)
 
+₽_RußIA & $_₽ubIჼ нАwА i_NASA 
+
+Publi©person
+
+ლ.ი ბ.м.

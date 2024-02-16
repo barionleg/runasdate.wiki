@@ -12,3 +12,8 @@ Welcome to the runasdate wiki!
 [Archivators](https://www.majorgeeks.com/mg/sortdate/file_managers_41d9.html)
 
 [root](https://www.tenforums.com/software-apps/165197-there-away-change-programs-date-time.html)
+
+Used to run SPEKTRUM PROgRAMm SPEKWIN32 https://effemm2.de/spekwin/spekwin_down_en_pt.html
+
+newer version: https://www.effemm2.de/spectragryph/index.html
+

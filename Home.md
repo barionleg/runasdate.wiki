@@ -13,10 +13,15 @@ Welcome to the runasdate wiki!
 
 [root](https://www.tenforums.com/software-apps/165197-there-away-change-programs-date-time.html)
 
-Used to run SPEKTRUM PROgRAMm SPEKWIN32 https://effemm2.de/spekwin/spekwin_down_en_pt.html
+Tested to run SPEKTRUM PROgRAMm SPEKWIN32 https://effemm2.de/spekwin/spekwin_down_en_pt.html
 
 newer version: https://www.effemm2.de/spectragryph/index.html
 
 SPEKWIN32 MANual on Fysi©hemie wordiginal language enad: https://barionleg.github.io/runasdate/Spekwin32_Manual_grey_3_2_uR.pdf
 
 SPEKWIN32 MANual on eჼgliSCH: https://barionleg.github.io/runasdate/Spekwin32_Manual_grey_3_2.pdf
+
+Installingar:
+
+![image](https://github.com/barionleg/runasdate/assets/102619282/6e7be5b6-b8bb-4af2-be63-87eb2880d184)
+

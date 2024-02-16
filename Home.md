@@ -17,6 +17,9 @@ Tested to run SPEKTRUM PROgRAMm SPEKWIN32 https://effemm2.de/spekwin/spekwin_dow
 
 newer version: https://www.effemm2.de/spectragryph/index.html
 
+![image](https://github.com/barionleg/runasdate/assets/102619282/33c747a3-e2fc-4985-a890-141a412f6ebd)
+
+
 SPEKWIN32 MANual on Fysi©hemie wordiginal language enad: https://barionleg.github.io/runasdate/Spekwin32_Manual_grey_3_2_uR.pdf
 
 SPEKWIN32 MANual on eჼgliSCH: https://barionleg.github.io/runasdate/Spekwin32_Manual_grey_3_2.pdf

@@ -17,3 +17,6 @@ Used to run SPEKTRUM PROgRAMm SPEKWIN32 https://effemm2.de/spekwin/spekwin_down_
 
 newer version: https://www.effemm2.de/spectragryph/index.html
 
+SPEKWIN32 MANual on Fysi©hemie wordiginal language enad: https://barionleg.github.io/runasdate/Spekwin32_Manual_grey_3_2_uR.pdf
+
+SPEKWIN32 MANual on eჼgliSCH: https://barionleg.github.io/runasdate/Spekwin32_Manual_grey_3_2.pdf

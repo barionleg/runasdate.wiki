@@ -3,7 +3,7 @@
 
 many manipulations was on date & time, because of nothing ... but thanks to weather station on upper orbits I do my lovely rutine, to messure light and weather and hope I could do more untill I on that planet!
 
-live spectrum there ♨ gravitational center are counted by my MЭ€₽Åჼ'"'"''🦄 
+live spectrum there ♨ gravitational center of light in this room are counted by my MЭ€₽Åჼ'"'"''🦄 
 
 ![image](https://github.com/barionleg/runasdate/assets/102619282/c838204b-36de-4992-949e-cd061d7fb95c)
 

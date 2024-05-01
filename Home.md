@@ -5,7 +5,9 @@ many manipulations was on date & time, because of nothing ... but thanks to weat
 
 live spectrum there ♨ gravitational center of light in this room are counted by my MЭ€₽Åჼ'"'"''🦄 
 
-and it is 290.26 newton meter on that 📊 diagramm or vector of light on screenshoot
+and it is 290.26 newton meter on that 📊 diagramm or vector of light on screenshoot, because even that programm is huere alt, and it no more possible to youse because of date mess, I find a contre programm to solve that discomfort and I not care who sale a newer version by my name in deitsland, called Doichland, so if man can ₽_RussiÅN on right 🥊 ₽_RußIÅჼ, wordiguinal mix of fysi©hemiЭ€ on Translit of 256 bit ©¥_რი_ლი© there possible more, then man can only restaurant dialect ...
+
+and how great is that რ radiolessons are in past and people do not know, that 500 years ago peole fly to space and not in live re-translation 60 years ago ... who gives to see such secret mission live? it is just a simulation people applause when they "land" curiosity on MARS, in princip just on digital MA₽$, and here you should understand more if you can that 'deamed' fysiChemie, i stället av so called 'Englisch', wich is not Ёп_Д'ли_дисней! right 🦔 Ёჼ_gli_SCH ... reef!
 
 ![image](https://github.com/barionleg/runasdate/assets/102619282/c838204b-36de-4992-949e-cd061d7fb95c)
 

@@ -5,6 +5,8 @@ many manipulations was on date & time, because of nothing ... but thanks to weat
 
 live spectrum there ♨ gravitational center of light in this room are counted by my MЭ€₽Åჼ'"'"''🦄 
 
+and it is 290.26 newton meter on that 📊 diagramm or vector of light on screenshoot
+
 ![image](https://github.com/barionleg/runasdate/assets/102619282/c838204b-36de-4992-949e-cd061d7fb95c)
 
 

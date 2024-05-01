@@ -6,7 +6,7 @@ Because every file & every code peace was token from my family, I have exclusive
 
 mjau!
 
-https://barionleg.github.io/ci_temp/html/spekwin_manual_en.html
+[https://barionleg.github.io/ci-temp/html/spekwin_manual_en.html](https://barionleg.github.io/runasdate/html/spekwin_manual_en.html)
 
 # RunAsDate: Run a program with the specified date/time
 

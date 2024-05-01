@@ -1,4 +1,12 @@
-Welcome to the runasdate wiki!
+[Welcome to the runasdate wiki!
+](https://github.com/barionleg/runasdate/wiki/Home/)
+
+Because every file & every code peace was token from my family, I have exclusive righs, to make it better, to wide borders of our Univerce, our Solar System! in future when somebody goes to ARTZ, doctore, Mediciჼ, he/she have hold your genetic code like cardiogramme and to say to nurse what to code over to make you better! my grandparents wrote special document 241 years ago about Medicle Insurance, but some "proletaj" wich is probably "priletaj", because of native ი, 😂, not understood that in Georgievsk, with barcode signature they made a big 📽 fmilY, but some people thinked it was some thing to scare people, because they have no idea about wordiginal fysiChemie ₽_RußIÅჼ there IÅ = I/Ø, ი/Å and Now ©leARTH is too important thing to talk about alone, when most students in scool and tose nannys, pay money to deal after, thet they knew my family, and jag vill spi på detta, alltså jag skitter på deras falska journalistik och andra saker, i restaurange könte man hålla av museets lebandiga monumental barn, för att bara äta deras miel! Vidright, gau? Och när de realiserar de är ex hijackt barn, hur kan de förtsätta hijackarnas bussiness? Ocuperade hoisar av ART och Ljus, hospitaler mm ... och det idag, när vi vet om det teatraliska monarchiet osv, då mest folk även jusste ej, vad ARCHi betyder ... 
+... när man evakuerar classiska musik och Architect cluber och unionen, när man skappat ett Univer dedikerad till det Hepatit C Natur Imunitetet, då Univercity och det studentcity hetter speciellt: Univer_Ci_tetti med speciela heracloglifer vid slutet i form av 📴 ტი = 800, om du kan kikka och se det som ske, sedan hundra året!
+
+mjau!
+
+https://barionleg.github.io/ci_temp/html/spekwin_manual_en.html
 
 # RunAsDate: Run a program with the specified date/time
 

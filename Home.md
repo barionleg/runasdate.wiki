@@ -1,6 +1,8 @@
 [Welcome to the runasdate wiki!
 ](https://github.com/barionleg/runasdate/wiki/Home/)
 
+https://barionleg.github.io/runasdate/html/spekwin_manual.html
+
 many manipulations was on date & time, because of nothing ... but thanks to weather station on upper orbits I do my lovely rutine, to messure light and weather and hope I could do more untill I on that planet!
 
 live spectrum there ♨ gravitational center of light in this room are counted by my MЭ€₽Åჼ'"'"''🦄 

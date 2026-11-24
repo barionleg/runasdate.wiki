@@ -1,5 +1,8 @@
-[Welcome to the runasdate wiki!
-](https://github.com/barionleg/runasdate/wiki/Home/)
+[Welcome to the runasdate wiki!](https://github.com/barionleg/runasdate/wiki/Home/)
+
+
+
+https://barionleg.github.io/runasdate/html/index.html
 
 https://barionleg.github.io/runasdate/html/spekwin_manual.html
 
@@ -48,6 +51,14 @@ SPEKWIN32 MANual on eჼgliSCH: https://barionleg.github.io/runasdate/Spekwin32_
 Installingar:
 
 ![image](https://github.com/barionleg/runasdate/assets/102619282/6e7be5b6-b8bb-4af2-be63-87eb2880d184)
+
+Alternative:  
+
+https://effemm2.de/spectragryph/down.html
+
+<img width="804" height="540" alt="image" src="https://github.com/user-attachments/assets/40494262-d98b-4c33-90fe-e517d19bf400" />
+
+
 
 ₽_RußIA & $_₽ubIჼ нАwА i_NASA 
 

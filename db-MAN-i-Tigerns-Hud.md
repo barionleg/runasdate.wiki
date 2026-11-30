@@ -26,7 +26,7 @@ T.I.R. 🏹
 
 <!--![II_8_db](https://github.com/barionleg/db/assets/102619282/2e1a3696-a9de-4f62-b6a0-f90fad582e21)-->
 
-<img width="1363" height="1048" alt="image" src="https://github.com/user-attachments/assets/cf6f7aec-c94a-4651-9367-784c03c819d6" />
+<img width="682" height="524" alt="image" src="https://github.com/user-attachments/assets/15893c15-a15b-40c7-a07a-b249b98b67b1" />
 
 
 

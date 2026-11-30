@@ -1,5 +1,4 @@
-[Welcome to the db MAN i Tigerns Hud wiki!
-](https://github.com/barionleg/db/wiki)
+[Welcome to the db MAN i Tigerns Hud wiki!](https://github.com/barionleg/db/wiki)
 
 # Preface
 
@@ -25,7 +24,11 @@ Your 🗳 votre sante 🍷 skoll!
 
 T.I.R. 🏹 
 
-![II_8_db](https://github.com/barionleg/db/assets/102619282/2e1a3696-a9de-4f62-b6a0-f90fad582e21)
+<!--![II_8_db](https://github.com/barionleg/db/assets/102619282/2e1a3696-a9de-4f62-b6a0-f90fad582e21)-->
+
+<img width="1024" height="782" alt="image" src="https://github.com/user-attachments/assets/3bc70921-73dc-4fcf-9555-f1e3bef36bb7" />
+
+
 
 ## förord
 
